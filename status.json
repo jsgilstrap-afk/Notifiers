@@ -1,9 +1,9 @@
 {
-  "status": "UNKNOWN",
+  "status": "OPEN",
   "confidence": {
-    "openScore": 0,
+    "openScore": 1000,
     "closedScore": 0,
-    "googleStatus": "UNAVAILABLE"
+    "googleStatus": "OPERATIONAL"
   },
-  "lastChecked": "2026-12-09T01:55:42.346Z"
+  "lastChecked": "2026-12-09T14:10:36.544Z"
 }
